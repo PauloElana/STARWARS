@@ -1,0 +1,241 @@
+import { StyleSheet } from 'react-native';
+
+const AppStyles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#000',
+  },
+  scrollContainer: {
+    flexGrow: 1,
+    paddingTop: 50,
+  },
+  header: {
+    alignItems: 'center',
+    marginBottom: 30,
+    paddingHorizontal: 20,
+    paddingTop: 20,
+  },
+  title: {
+    fontSize: 28,
+    fontWeight: 'bold',
+    color: '#FFE81F',
+    textAlign: 'center',
+    marginBottom: 10,
+    letterSpacing: 2,
+  },
+  subtitle: {
+    fontSize: 16,
+    color: '#CCC',
+    textAlign: 'center',
+    lineHeight: 22,
+  },
+  starWarsTitle: {
+    fontSize: 36,
+    fontWeight: 'bold',
+    color: '#FFE81F',
+    letterSpacing: 8,
+    marginBottom: 10,
+  },
+  loadingContent: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  loadingSubtitle: {
+    fontSize: 16,
+    color: '#CCC',
+    fontStyle: 'italic',
+    marginBottom: 20,
+  },
+  loadingContainer: {
+    alignItems: 'center',
+    paddingVertical: 20,
+  },
+  loadingText: {
+    color: '#CCC',
+    fontSize: 16,
+    marginTop: 10,
+    textAlign: 'center',
+  },
+  form: {
+    paddingHorizontal: 20,
+  },
+  inputLabel: {
+    color: '#FFE81F',
+    fontSize: 16,
+    fontWeight: 'bold',
+    marginBottom: 8,
+    marginTop: 15,
+  },
+  input: {
+    backgroundColor: '#1a1a1a',
+    color: '#FFF',
+    padding: 15,
+    marginBottom: 15,
+    borderRadius: 10,
+    borderWidth: 1,
+    borderColor: '#333',
+  },
+  primaryButton: {
+    backgroundColor: '#FFE81F',
+    padding: 18,
+    borderRadius: 10,
+    alignItems: 'center',
+    marginTop: 20,
+    elevation: 3,
+    shadowColor: '#FFE81F',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.3,
+    shadowRadius: 4,
+  },
+  primaryButtonText: {
+    color: '#000',
+    fontSize: 18,
+    fontWeight: 'bold',
+    letterSpacing: 1,
+  },
+  secondaryButton: {
+    backgroundColor: '#333',
+    padding: 15,
+    borderRadius: 10,
+    alignItems: 'center',
+    marginBottom: 15,
+    borderWidth: 1,
+    borderColor: '#555',
+  },
+  secondaryButtonText: {
+    color: '#FFE81F',
+    fontSize: 16,
+    fontWeight: 'bold',
+  },
+  logoutButton: {
+    backgroundColor: '#4a1a1a',
+    borderColor: '#FF6B6B',
+  },
+  logoutButtonText: {
+    color: '#FF6B6B',
+    fontSize: 16,
+    fontWeight: 'bold',
+  },
+  searchContainer: {
+    paddingHorizontal: 20,
+    marginBottom: 20,
+  },
+  searchInput: {
+    backgroundColor: '#1a1a1a',
+    color: '#FFF',
+    padding: 15,
+    borderRadius: 10,
+    fontSize: 16,
+    borderWidth: 1,
+    borderColor: '#333',
+  },
+  charactersList: {
+    flex: 1,
+  },
+  characterItem: {
+    backgroundColor: '#1a1a1a',
+    marginHorizontal: 20,
+    marginBottom: 15,
+    padding: 20,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#333',
+  },
+  characterName: {
+    fontSize: 20,
+    fontWeight: 'bold',
+    color: '#FFE81F',
+    marginBottom: 12,
+    textAlign: 'center',
+  },
+  characterDetails: {
+    marginTop: 10,
+  },
+  characterDetail: {
+    fontSize: 14,
+    color: '#CCC',
+    marginBottom: 6,
+    paddingLeft: 5,
+  },
+  emptyContainer: {
+    alignItems: 'center',
+    paddingVertical: 50,
+    paddingHorizontal: 20,
+  },
+  emptyText: {
+    color: '#666',
+    textAlign: 'center',
+    fontSize: 18,
+    marginBottom: 10,
+  },
+  emptySubtext: {
+    color: '#444',
+    textAlign: 'center',
+    fontSize: 14,
+  },
+  selectedCharacterContainer: {
+    backgroundColor: '#1a1a1a',
+    marginHorizontal: 20,
+    marginBottom: 30,
+    padding: 25,
+    borderRadius: 15,
+    alignItems: 'center',
+    borderWidth: 2,
+    borderColor: '#FFE81F',
+  },
+  favoriteTitle: {
+    fontSize: 16,
+    fontWeight: 'bold',
+    color: '#FFE81F',
+    marginBottom: 15,
+    letterSpacing: 1,
+  },
+  selectedCharacterName: {
+    fontSize: 26,
+    fontWeight: 'bold',
+    color: '#FFF',
+    marginBottom: 20,
+    textAlign: 'center',
+  },
+  characterDetailsContainer: {
+    alignSelf: 'stretch',
+  },
+  detailItem: {
+    fontSize: 16,
+    color: '#CCC',
+    marginBottom: 8,
+    paddingLeft: 10,
+  },
+  actionButtons: {
+    paddingHorizontal: 20,
+    paddingBottom: 30,
+  },
+  profileContainer: {
+    backgroundColor: '#1a1a1a',
+    marginHorizontal: 20,
+    marginBottom: 30,
+    padding: 25,
+    borderRadius: 15,
+    borderWidth: 1,
+    borderColor: '#333',
+  },
+  profileSection: {
+    marginBottom: 20,
+  },
+  profileLabel: {
+    fontSize: 16,
+    fontWeight: 'bold',
+    color: '#FFE81F',
+    marginBottom: 8,
+  },
+  profileValue: {
+    fontSize: 16,
+    color: '#FFF',
+    paddingLeft: 10,
+  },
+});
+
+export default AppStyles;
+
+
